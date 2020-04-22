@@ -1,3 +1,3 @@
 * [[Home]]
-* [[【Project A】2D Parking Simulator]]
+* [[Project A]]
   * [[Car Model]]
