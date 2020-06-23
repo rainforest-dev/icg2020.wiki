@@ -1,4 +1,6 @@
 [[https://github.com/r08521610/icg2020/blob/wiki/images/images/final_project/cover.png]]
+* Demo Video
+[![Demo Video](https://img.youtube.com/vi/b2NoBMs_OeI/0.jpg)](https://www.youtube.com/watch?v=b2NoBMs_OeI)
 ## Characters Animators and Animations
 * Animator 透過 Parameters 的變化自動切換 States。
 * 而一些動畫特殊時間點需執行的動作（譬如攻擊結束傷害判定）則透過 Animation Events 觸發。
